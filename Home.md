@@ -1,4 +1,4 @@
-In this wiki we describe the Micro-Aerial Vehicle (MAV) hardware- and software-setup used at the Vision for Robotics Lab for fully autonomous flight.
+In this wiki we describe the Micro-Aerial Vehicle (MAV) hardware- and software-setup used at the Vision for Robotics Lab for fully autonomous flights.
 
 [**MAV Hardware**](https://github.com/VIS4ROB-lab/mav_hardware/wiki/MAV-Hardware)
 
