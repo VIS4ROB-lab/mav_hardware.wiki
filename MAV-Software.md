@@ -5,7 +5,7 @@
 
 Our typical software communication setup for autonomous flight is shown in Figure 1.
 The **Base Station** and **NUC** are connected to a common wifi network.
-We use the Base Station to remotly control the NUC via ssh to start and stop the necessary software running on the drone's PC.
+We use the Base Station to remotly control the NUC via `ssh` to start and stop the necessary software running on the drone's PC.
 In addition, we run QGroundControl (ground control software for the flight controller) on the Base Station and use RViz to visualize ROS nodes running on the NUC.
 To get telemetry data, the telemetry radio is connected to the Base Station via USB.
 Similarly, if you have an RTK GPS base station it is also connected to the base station PC via USB (QGroundControl will then send the RTK correction terms to the flight controller over the telemetry radio connection).
@@ -44,9 +44,9 @@ and set these parameters according to your drone's geometry (offset between flig
 ## Using Visual-Inertial Odometry
 
 A guide on external position estimates is available [here](https://docs.px4.io/master/en/ros/external_position_estimation.html).
-For Visual-Inertial Odometry (VIO) we need an appropriate sensor connected to the NUC and VO/SLAM running on the drone which can output position estimates at a rate above 30 Hz (if the rate falls below this threshold the flight controller will ignore the messages).
-Forwarding the VO estimate to the flight controller makes planning a lot easier, since we know that the flight controller and planner are using the same coordinate frame.
-In this setup, the world origin will be dictated by the VO/SLAM system.
+For Visual-Inertial Odometry (VIO) we need an appropriate sensor connected to the NUC and VIO/SLAM running on the drone which can output position estimates at a rate above 30 Hz (if the rate falls below this threshold the flight controller will ignore the messages).
+Forwarding the VIO estimate to the flight controller makes planning a lot easier, since we know that the flight controller and planner are using the same coordinate frame.
+In this setup, the world origin will be dictated by the VIO/SLAM system.
 
 You need to set the following settings via QGroundControl in Vehicle Setup/Parameters/EKF2 (this determines, which data is used for the flight controller's state estimation):
 
@@ -62,7 +62,7 @@ and set these parameters according to your drone's geometry (offset between flig
 
 Example code for a ROS node that publishes commands can be found [here](https://docs.px4.io/master/en/ros/mavros_offboard.html).
 A couple of important points to note:
-1. The flight controller needs to be in Offboard mode to accept any position, velocity, or trajectory commands.
+1. The flight controller needs to be in _Offboard_ mode to accept any position, velocity, or trajectory commands.
 2. The command rate must be above 2 Hz. If the flight controller detects a timeout of more than 500 ms (default value) between consecutive commands it will fall out of Offboard mode.
 3. You can either switch manually into Offboard mode using the remote, or switch by sending the appropriate command via mavros (as in the linked example above).
 4. The flight controller will only switch to Offboard mode, if you are already streaming commands at a minimum rate of 2 Hz.
@@ -77,7 +77,7 @@ Here we list a few useful software tools with a short description and pitfalls i
 [Kalibr](https://github.com/ethz-asl/kalibr) is a powerful calibration suite. We use it to calibrate camera intrinsics as well as camera-to-camera calibration, and camera-to-imu calibration.
 
 ## Image Undistort
-[Image Undistort](https://github.com/ethz-asl/image_undistort) can rectify images and create 3D pointclouds from stereo images and can be used as an alternative to the ```image_proc``` package. A modified version with minor improvements is forked [here](https://github.com/ykompis/image_undistort).
+[Image Undistort](https://github.com/ethz-asl/image_undistort) can rectify images and create 3D pointclouds from stereo images and can be used as an alternative to the ```image_proc``` ROS package. A modified version with minor improvements is forked [here](https://github.com/VIS4ROB-lab/image_undistort).
 
 ## VINS-Fusion
 
