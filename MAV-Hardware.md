@@ -6,11 +6,11 @@
 We use the commercially available _Holybro X500_ (v1) quadrotor frame with a _Pixhawk 4_ flight controller and a _Holybro Telemetry Radio v3_ available as a kit e.g. [here](https://shop.holybro.com/x500-kit_p1180.html), as shown in Figure 1.
 The kit contains almost everyting needed to fly, but there are a few things missing: batteries, an RC receiver and remote, and a computer for autonomous flight.
 
-The frame weighs less than 1 kg and has a max payload of around 1 kg making it possible to mount a computer and sensors for fully autonomous flight.
+The frame weighs less than 1 kg and has a maximum payload of around 1 kg making it possible to mount a computer and sensors for fully autonomous flight.
 Detailed build instructions for the frame and the wiring are available in the [PX4 documentation](https://docs.px4.io/master/en/frames_multicopter/holybro_x500_pixhawk4.html).
 
 In general, if you are new to MAVs, RC systems, or the PX4 ecosystem you can find a lot of essential information on [docs.px4.io](https://docs.px4.io/master/en/), e.g. the fairly thorough [getting started guide](https://docs.px4.io/master/en/getting_started/).
-Another place with lots of useful research oriented information from ASL (autonomous systems lab) can be found [here](https://github.com/ethz-asl/mav_tools_public/wiki).
+Another place with lots of useful research oriented information from ASL (Autonomous Systems Lab) can be found [here](https://github.com/ethz-asl/mav_tools_public/wiki).
 
 If you want to mount a NUC, a 12V power rail, or PC hot-swapping, first read the [on-board computing](#on-board-computing) section and the [power](#power) section before completing the assembly of the frame (otherwise you might need to partially disassemble the frame again).
 
@@ -92,10 +92,10 @@ The energy freed by active braking will flow back into the main battery but larg
 
 ## Power Hot-Swap
 
-In order to keep the PC alive while replacing the main batteries we need a power hot-swap controller.
+In order to keep the PC on while replacing the main batteries we need a power hot-swap controller.
 Such a controller can safely switch between multiple power sources (selecting the input with the highest voltage while preventing current flowing from the higher voltage source to the lower voltage source).
 A simple setup with two Schottky diodes will do the trick, but is relatively inefficient due to the voltage drop over the diode leading to unnecessary power loss and hot components.
-But we can create an _ideal diode_ with a small microcontroller (e.g. [LTC4412](https://www.analog.com/media/en/technical-documentation/data-sheets/4412fb.pdf)) and a power MOSFET.
+However, we can create an _ideal diode_ with a small microcontroller (e.g. [LTC4412](https://www.analog.com/media/en/technical-documentation/data-sheets/4412fb.pdf)) and a power MOSFET.
 
 We use two of these ideal diodes for efficient power hot-swapping and provide a schematic (Figure 5) and PCB layout (Figure 6).
 The hot-swap board has two inputs and a single output: the output is connected to the PC, the first input is connected to the main battery, and the second will be connected to a battery while switching the main battery.
@@ -107,8 +107,9 @@ Thus, the PC will always be powered while the rest of the flight controller will
 ![hotswapPCB](https://user-images.githubusercontent.com/36622275/143037374-9d9c5bc5-f35d-462a-918f-a99833b5ba0b.png)
 **Figure 7** PCB for power hot-swapping with two XT60 inputs.
 
-The PCB with the proposed components cannot be used to power the entire drone! 
-The motors need to be directly connected to the battery, otherwise the reverse current from active breaking will over-volt the system (and very likely kill any connected electronics, speaking from experience).
+**Note:** The PCB with the proposed components cannot be used to power the entire drone! 
+The motors need to be directly connected to the battery, otherwise the reverse current from active breaking will over-volt the system.
+In our experience, this is likely to kill all connected electronics.
 Besides, the components cannot handle the large currents necessary to drive the motors.
 Please follow the wiring diagram shown in [Wiring](#wiring) and only connect the PC (or possibly also the 5V/12V rail) to the output of the hot-swap controller.
 More info about the provided schematic and PCB layout can be found under [Resources](#pcbs).
@@ -126,10 +127,10 @@ We use an off-the-shelf 12V regulator (iFlight Mirco BEC 5V/12V) with either 5V 
 It can handle up to 2A at 12V or 3A at 5V (but does get uncomfortably hot when pushed to this limit).
 A simple PCB layout for a 12V rail, shown in Figure 8, with Molex Micro-Fit connectors is provided in the resources.
 
+Please note that the iFlight Mirco BEC 5V/12V is not powerful enough to power e.g. a Jetson Nano.
+
 ![12vrail](https://user-images.githubusercontent.com/36622275/145020592-514c05bd-b2cf-4190-8ab2-bc88994d17d6.jpg)
 **Figure 9** 12V distribution board mounted on the MAV
-
-Please note that the iFlight Mirco BEC 5V/12V is not powerful enough to power e.g. a Jetson Nano.
 
 ## Wiring
 
