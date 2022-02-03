@@ -149,6 +149,7 @@ List of sensors that we have used:
 
 | Sensor   | Type       | Link |
 |----------|------------|------|
+| RealSense D455 | Visual-inertial sensor with stereo global shutter IR cameras, a wide-angle global shutter RGB camera, and an IMU. | [www.intelrealsense.com/depth-camera-d455/](https://www.intelrealsense.com/depth-camera-d455/) |
 | Alphasense Core | Visual-inertial sensor with up to 5 synchronized global shutter mono cameras and an IMU. | [github.com/sevensense-robotics/alphasense_core_manual](https://github.com/sevensense-robotics/alphasense_core_manual) |
 | Skybotix VI-Sensor | Visual-inertial sensor with stereo synchronized global shutter mono cameras and IMU. | [wiki.ros.org/vi_sensor](http://wiki.ros.org/vi_sensor) |
 | ZED 2 | Visual-inertial sensor with stereo synchronized rolling shutter color cameras, IMU, barometer, and magnometer. | [stereolabs.com/zed-2/](https://www.stereolabs.com/zed-2/) |
