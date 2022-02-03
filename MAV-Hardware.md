@@ -163,31 +163,37 @@ List of sensors that we have used:
 
 In the resource folder of this repository we provide 3D models meant for 3D printing e.g. on a HP Jet Fusion printer in nylon. 
 The parts are not designed for FDM printing, but you might still be able to print the parts successfully with supports.
-If you do not have access to a 3D printer you can easily order them from a 3D printing service.
+If you do not have access to a 3D printer you can easily order these parts from an online 3D printing service.
+
+Alternatively, we provide links to the original models. You can view and download the assemblies from your browser in any format or directly import them to your Fusion 360 workspace. This allows you to modify all parts in your own CAD software if necessary.
 
 We list all parts below together with any additional material that is required.
 
 ### NUC
 ![NUC_7_gen](https://user-images.githubusercontent.com/36622275/145217042-6587d4e9-5cad-4c2a-8274-ce7abbe1a776.jpg)
-**Figure 11** We mount the Intel NUCs below the frame and replace the standard battery board with our own. 
+**Figure 11** <sup>[View Model Online](https://a360.co/3saEU5f)</sup> 
+We mount the Intel NUCs below the frame and replace the standard battery board with our own. 
 The NUC mounts (red) can be fastened to the carbon fiber rails with M2.5 machine screws. 
 The replacement battery plate (green) is fastened with M3 nylon stand-offs (20 mm) and M3 nylon screws. 
 You need an M2.5 and M3 tap to cut threads directly into the 3D printed nylon parts.
 Standard wifi antennas can be mounted on the back NUC mount.
 
 ![NUC_11_gen](https://user-images.githubusercontent.com/36622275/145217047-7c105416-96db-49b0-a0a7-e3f346219d97.jpg)
-**Figure 12** The newer generation of Intel NUCs feature a larger heatsink, but the hole spacing is the same (we can therefore use the same battery plate). 
+**Figure 12** <sup>[View Model Online](https://a360.co/3Gnlor1)</sup> 
+The newer generation of Intel NUCs feature a larger heatsink, but the hole spacing is the same (we can therefore use the same battery plate). 
 Use M2 set screws to fix the mounts (red) to the carbon fiber rails.
 Standard wifi antennas can be mounted on the back NUC mount.
 The M3 nylon stand-offs are 12 mm long.
 
 ![top_battery_plate](https://user-images.githubusercontent.com/36622275/145217052-4924c559-4753-4e1f-92ac-ec6f966810a6.jpg)
-**Figure 13** The top battery plate can be used for a battery, a NUC, or e.g. a Jetson Nano. 
+**Figure 13** <sup>[View Model Online](https://a360.co/3J3Kpto)</sup> 
+The top battery plate can be used for a battery, a NUC, or e.g. a Jetson Nano. 
 The custom stand-offs (blue) snap into the top plate of the MAV's frame, the plate (red) is attached to the stand-offs with ten M2.5x5 countersunk screws. 
 The remaining holes can be tapped for M3 and M2.5 stand-offs. The spacing is setup for a NUC or the Jetson Nano development board.
 
 ![TX2_NUC](https://user-images.githubusercontent.com/36622275/145217054-57fe84e7-c8e7-4802-a3e9-e645ae309a93.jpg)
-**Figure 14** Combined mount (red) for a Jetson TX2 on an Orbitty carrier with M3 nylon stand-offs (blue).
+**Figure 14** <sup>[View Model Online](https://a360.co/3uoltZe)</sup> 
+Combined mount (red) for a Jetson TX2 on an Orbitty carrier with M3 nylon stand-offs (blue).
 Use M2 set screws to fix the mounts to the carbon fiber rails.
 
 ### Alphasense Core
@@ -195,55 +201,66 @@ We use a custom 3D printed stereo cage for the alphasense core.
 This allows us to only replace the cage "lid" for different mounting configurations.
 
 ![alphasense_0_deg](https://user-images.githubusercontent.com/36622275/145217032-e25e87a1-187d-478a-8778-09a4cc779525.jpg)
-**Figure 15** Horizontal mount for alphasense core. Stereo cage in gray, horizontal lid in red. 
+**Figure 15** <sup>[View Model Online](https://a360.co/3L6YQyx)</sup> 
+Horizontal mount for alphasense core. Stereo cage in gray, horizontal lid in red. 
 Use an M2.5 tap to cut threads into the cage and the lid.
 
 ![alphasense_20_deg](https://user-images.githubusercontent.com/36622275/145217036-201486e3-5701-4b60-9b1c-a1e92687d288.jpg)
-**Figure 16** Tilted mount for alphasense core. Stereo cage in gray, lid with a 20° tilt in red.
+**Figure 16** <sup>[View Model Online](https://a360.co/3uohsEn)</sup> 
+Tilted mount for alphasense core. Stereo cage in gray, lid with a 20° tilt in red.
 
 ![alphasense_bluefox](https://user-images.githubusercontent.com/36622275/145217039-1fe08815-a331-4afd-a13e-e33086ee65bf.jpg)
-**Figure 17** Downlooking stereo + RGB cage for the alphasense core and a bluefox camera. This cage is compatible with both lids.
+**Figure 17** <sup>[View Model Online](https://a360.co/3oIEDWn)</sup> 
+Downlooking stereo + RGB cage for the alphasense core and a bluefox camera. This cage is compatible with both lids.
 
 ### Skybotix VI Sensor
 ![vi_sensor_0_deg](https://user-images.githubusercontent.com/36622275/145217060-62c33154-c57d-4990-979a-801a6689bca5.jpg)
-**Figure 18** Horizontal mount (blue) for the VI sensor.
+**Figure 18** <sup>[View Model Online](https://a360.co/3uoHSWr)</sup> 
+Horizontal mount (blue) for the VI sensor.
 Use an M2 and M2.5 taps to cut threads.
 
 ![vi_sensor_20_deg](https://user-images.githubusercontent.com/36622275/145217063-5f075ce8-62a8-4036-af68-738764082339.jpg)
-**Figure 19** Mount (blue) with a 20° tilt for the VI sensor.
+**Figure 19** <sup>[View Model Online](https://a360.co/3ghFbhc)</sup> 
+Mount (blue) with a 20° tilt for the VI sensor.
 Use an M2 and M2.5 taps to cut threads.
 
 ### Stereolabs ZED 2
 ![ZED_0_deg](https://user-images.githubusercontent.com/36622275/145217064-a18c9e2e-6a30-4cb2-b107-319ac2abc3ad.jpg)
-**Figure 20** Mount (red) for a ZED 2 in a horizontal configuration.
+**Figure 20** <sup>[View Model Online](https://a360.co/3rn3kZU)</sup> 
+Mount (red) for a ZED 2 in a horizontal configuration.
 This is directly fixed to the carbon fiber rails with two M2.5x6 mm machine screws.
 Use M3x12 mm machine screws to fix the ZED 2 to the mount.
 
 ![ZED_90_deg](https://user-images.githubusercontent.com/36622275/145217066-f24404b0-646a-467e-8e9b-31430f2396dd.jpg)
-**Figure 21** Mount (red) for a ZED 2 in a downlooking configuration.
+**Figure 21** <sup>[View Model Online](https://a360.co/34fVF75)</sup> 
+Mount (red) for a ZED 2 in a downlooking configuration.
 This is directly fixed to the carbon fiber rails with two M2.5x6 mm machine screws.
 Use M3x12 mm machine screws to fix the ZED 2 to the mount.
 
 ### Bluefox
 ![bluefox_90_deg](https://user-images.githubusercontent.com/36622275/145217041-3b7d68e8-c69b-4009-9669-7551bbac277c.jpg)
-**Figure 22** Mount (red) for a bluefox 2 camera in a downlooking configuration.
+**Figure 22** <sup>[View Model Online](https://a360.co/3J3xHKO)</sup> 
+Mount (red) for a bluefox 2 camera in a downlooking configuration.
 This is directly fixed to the carbon fiber rails with two M2.5x6 mm machine screws.
 
 ### Venus
 ![venus_90_deg](https://user-images.githubusercontent.com/36622275/145217055-6b3598a2-b8af-4776-99e8-db55039a3eee.jpg)
-**Figure 23** Mount (red) for a Venus camera in a downlooking configuration.
+**Figure 23** <sup>[View Model Online](https://a360.co/3J6BzLr)</sup> 
+Mount (red) for a Venus camera in a downlooking configuration.
 This is directly fixed to the carbon fiber rails with two M2.5x6 mm machine screws.
 Use M2x5 mm machine screws to fix the camera to the mount.
 
 ### Benewake TF02 Pro Range Sensor
 ![TF02_pro_90_deg](https://user-images.githubusercontent.com/36622275/145217050-cf0c14d2-4c93-4482-af8d-80cf4c37f048.jpg)
-**Figure 24** Mount (red) for a range sensor in a downlooking configuration.
+**Figure 24** <sup>[View Model Online](https://a360.co/3HsnszA)</sup> 
+Mount (red) for a range sensor in a downlooking configuration.
 This is directly fixed to the carbon fiber rails with two M2 set screws.
 Use M2.5x6 mm machine screws to fix the range sensor to the mount.
 
 ### RealSense D455
 ![RealSense D455 0 deg](https://user-images.githubusercontent.com/36622275/152351261-5c1c8a69-f4cc-4442-9aae-df60199a9529.jpeg)
-**Figure 25** Mount (red) for a RealSense D455 depth sensor.
+**Figure 25** <sup>[View Model Online](https://a360.co/3J0j62P)</sup> 
+Mount (red) for a RealSense D455 depth sensor.
 This is directly clamped to the carbon fiber rails with two M2.5x6 mm machine screws.
 Use M4x10 mm machine screws to fix the sensor to the mount.
 
