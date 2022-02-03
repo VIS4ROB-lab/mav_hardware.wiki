@@ -241,6 +241,12 @@ Use M2x5 mm machine screws to fix the camera to the mount.
 This is directly fixed to the carbon fiber rails with two M2 set screws.
 Use M2.5x6 mm machine screws to fix the range sensor to the mount.
 
+### RealSense D455
+![RealSense D455 0 deg](https://user-images.githubusercontent.com/36622275/152351261-5c1c8a69-f4cc-4442-9aae-df60199a9529.jpeg)
+**Figure 25** Mount (red) for a RealSense D455 depth sensor.
+This is directly clamped to the carbon fiber rails with two M2.5x6 mm machine screws.
+Use M4x10 mm machine screws to fix the sensor to the mount.
+
 ## PCBs
 We provide schematics and gerber files for the battery hot-swap board.
 Schematics are available as a PDF and as a .json file compatible with the easyEDA design software (online and free to use).
