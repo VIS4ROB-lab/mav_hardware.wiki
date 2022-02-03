@@ -64,7 +64,7 @@ We provide STL and CAD files in the resource folder to 3D print mounting bracket
 
 # Remote Control
 Although autonomous flight is our goal, a safety pilot needs to be able to take over at any time.
-This requires an RC receiver (in our case a _FrSky XM+_) on the drone and a remote (e.g. a _Radiomaster TX16S_), see Figure 4. 
+This requires an RC receiver (in our case a _FrSky XM+_) on the drone and a remote (e.g. a _Radiomaster TX16S_), see Figure 5. 
 Follow [this](https://docs.px4.io/master/en/config/radio.html) guide in the px4 documentation on how to setup and bind a remote control.
 
 We use standard key mapping and we dedicate one switch on the remote to switch between flight modes (between _Stabilized Mode_, _Position Mode_, and _Offboard Mode_).
@@ -97,7 +97,7 @@ Such a controller can safely switch between multiple power sources (selecting th
 A simple setup with two Schottky diodes will do the trick, but is relatively inefficient due to the voltage drop over the diode leading to unnecessary power loss and hot components.
 However, we can create an _ideal diode_ with a small microcontroller (e.g. [LTC4412](https://www.analog.com/media/en/technical-documentation/data-sheets/4412fb.pdf)) and a power MOSFET.
 
-We use two of these ideal diodes for efficient power hot-swapping and provide a schematic (Figure 5) and PCB layout (Figure 6).
+We use two of these ideal diodes for efficient power hot-swapping and provide a schematic (Figure 6) and PCB layout (Figure 7).
 The hot-swap board has two inputs and a single output: the output is connected to the PC, the first input is connected to the main battery, and the second will be connected to a battery while switching the main battery.
 Thus, the PC will always be powered while the rest of the flight controller will temporarily lose power when switching.
 
@@ -116,7 +116,7 @@ More info about the provided schematic and PCB layout can be found under [Resour
 
 **Disclaimer: no one with power electronics experience / qualifications has ever looked at the presented circuit. It seems to work but we never leave the MAVs plugged in unattended in case it fails and causes a fire.**
 
-Hot-swapping requires three batteries (or two batteries and e.g a 12V power supply) as shown in Figure 7.
+Hot-swapping requires three batteries (or two batteries and e.g a 12V power supply) as shown in Figure 8.
 ![Battery Hot Swap Procedure](https://user-images.githubusercontent.com/36622275/144632875-b11e4851-10c3-48e5-b452-2d7ca044d3bf.png)
 **Figure 8** Hot-swapping using three batteries. Battery 2 could be replaced with e.g. a 12V power supply.
 
@@ -125,7 +125,7 @@ Hot-swapping requires three batteries (or two batteries and e.g a 12V power supp
 Some sensors will need regulated power, e.g. 12V. 
 We use an off-the-shelf 12V regulator (iFlight Mirco BEC 5V/12V) with either 5V or 12V output. 
 It can handle up to 2A at 12V or 3A at 5V (but does get uncomfortably hot when pushed to this limit).
-A simple PCB layout for a 12V rail, shown in Figure 8, with Molex Micro-Fit connectors is provided in the resources.
+A simple PCB layout for a 12V rail, shown in Figure 9, with Molex Micro-Fit connectors is provided in the resources.
 
 Please note that the iFlight Mirco BEC 5V/12V is not powerful enough to power e.g. a Jetson Nano.
 
@@ -134,7 +134,7 @@ Please note that the iFlight Mirco BEC 5V/12V is not powerful enough to power e.
 
 ## Wiring
 
-Follow the wiring diagram in Figure 9 when using the hot-swap controller. 
+Follow the wiring diagram in Figure 10 when using the hot-swap controller. 
 
 ![Power Wiring](https://user-images.githubusercontent.com/36622275/143076425-d5414fcf-0527-48d7-874d-c105d38dda5a.png)
 **Figure 10** Wiring diagram with hot-swap controller
