@@ -5,7 +5,9 @@
 
 Our typical software communication setup for autonomous flight is shown in Figure 1.
 The **Base Station** and **NUC** are connected to a common wifi network.
-We use the Base Station to remotly control the NUC via `ssh` to start and stop the necessary software running on the drone's PC.
+We use the Base Station to remotely control the NUC via `ssh` to start and stop the necessary software running on the drone's PC.
+We recommend using `screen` when connecting remotely (install with `sudo apt install screen`) in order to reconnect to any terminal if your ssh connection drops unexpectedly.
+
 In addition, we run QGroundControl (ground control software for the flight controller) on the Base Station and use RViz to visualize ROS nodes running on the NUC.
 To get telemetry data, the telemetry radio is connected to the Base Station via USB.
 Similarly, if you have an RTK GPS base station it is also connected to the base station PC via USB (QGroundControl will then send the RTK correction terms to the flight controller over the telemetry radio connection).
