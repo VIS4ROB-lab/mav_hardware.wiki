@@ -82,11 +82,15 @@ Educate yourself in advance and be cautious.
 
 <img src="https://user-images.githubusercontent.com/36622275/143026416-7ed7af4f-7def-4e07-bc5b-b8f8acd696fe.png" alt="battery_warning" height="70">
 
-The recommended battery for the _X500_ frame is a 5000 mAh 4S Li-Po, although we have had good experiences with up to 6300 mAh batteries.
+The recommended battery for the _X500_ frame is a 5000 mAh 4S Li-Po, although we have had good experiences with up to 6300 mAh 4S Li-Po batteries.
 Such a battery is able to power the drone and the PC for approximately 15 minutes (flying controlled, slow and smooth trajectories).
 
-Such a short battery life is pretty inconvenient if you connect your PC directly to the main battery since you would need to restart everything on the on-board PC after each experiment.
-Additionally, everything that is powered directly by the main flight battery needs to pretty resistant to voltage spikes.
+We recommend to always use a Li-Po battery voltage monitor when a battery is in use as seen in Figure 1. 
+The monitor checks the battery voltage and sounds an alarm if the voltage starts to drop below a safe level (the alarm is loud enough that you will hear it even during flights). 
+This prevents the battery from entering a deep discharge state which essentially renders a battery useless.
+
+A short battery life is pretty inconvenient if you connect your PC directly to the main battery since you would need to restart everything on the on-board PC after each experiment.
+Additionally, everything that is powered directly by the main flight battery needs to be pretty resistant to voltage spikes.
 Modern ESCs can (and will) actively brake the rotors.
 The energy freed by active braking will flow back into the main battery but large voltage spikes may occur.
 
