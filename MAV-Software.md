@@ -39,6 +39,8 @@ You need to set the following settings via QGroundControl in Vehicle Setup/Param
 
 ```EKF2_HGT_MODE```: _GPS_
 
+```EKF2_MAG_TYPE```: _Automatic_
+
 and set these parameters according to your drone's geometry (offset between flight controller and GPS antenna):
 
 ```EKF2_GPS_POS_X```, ```EKF2_GPS_POS_Y```, ```EKF2_GPS_POS_Z```
@@ -55,6 +57,8 @@ You need to set the following settings via QGroundControl in Vehicle Setup/Param
 ```EKF2_AID_MASK```: _280_ (tick _vision position fusion_, _vision velocity fusion_, and _vision yaw fusion_)
 
 ```EKF2_HGT_MODE```: _Vision_
+
+```EKF2_MAG_TYPE```: _None_
 
 and set these parameters according to your drone's geometry (offset between flight controller and the VO frame):
 
