@@ -93,3 +93,7 @@ Since a typical camera frame rate of 20 Hz is below the minimum rate input for t
 ## Voxblox
 
 [Voxblox](https://github.com/ethz-asl/voxblox) is great for online 3D mapping and planning. Voxblox builds a global euclidean singed distance field from input pointclouds and a state estimate.
+
+## PX4 Flight Review
+
+[PX4 Flight Review](https://review.px4.io/) is an online tool to inspect flight logs from the flight controller. You can download flight logs from the flight controller over USB or the telemetry connection and visualize the data to analyize a flight.
