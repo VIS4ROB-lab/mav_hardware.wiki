@@ -109,7 +109,7 @@ Thus, the PC will always be powered while the rest of the flight controller will
 **Figure 6** Schematic of power hot-swap controller
 
 ![hotswapPCB](https://user-images.githubusercontent.com/36622275/143037374-9d9c5bc5-f35d-462a-918f-a99833b5ba0b.png)
-**Figure 7** PCB for power hot-swapping with two XT60 inputs.
+**Figure 7a** PCB for power hot-swapping with two XT60 inputs.
 
 **Note:** The PCB with the proposed components cannot be used to power the entire drone! 
 The motors need to be directly connected to the battery, otherwise the reverse current from active breaking will over-volt the system.
@@ -117,6 +117,12 @@ In our experience, this is likely to kill all connected electronics.
 Besides, the components cannot handle the large currents necessary to drive the motors.
 Please follow the wiring diagram shown in [Wiring](#wiring) and only connect the PC (or possibly also the 5V/12V rail) to the output of the hot-swap controller.
 More info about the provided schematic and PCB layout can be found under [Resources](#pcbs).
+
+### Power Hot-Swap without XT60 connectors
+There is also a smaller version of this PCB without the bulky XT60 connectors and with a single status LED only indicating if the output has power. 
+
+![hot_sawp](https://user-images.githubusercontent.com/36622275/189549593-26ad7125-a430-4c13-9cd1-23ec3e7c8dca.jpeg)
+**Figure 7b** Smaller PCB for power hot-swapping without connectors.
 
 **Disclaimer: no one with power electronics experience / qualifications has ever looked at the presented circuit. It seems to work but we never leave the MAVs plugged in unattended in case it fails and causes a fire.**
 
@@ -272,6 +278,26 @@ Use M4x10 mm machine screws to fix the sensor to the mount.
 We provide schematics and gerber files for the battery hot-swap board.
 Schematics are available as a PDF and as a .json file compatible with the easyEDA design software (online and free to use).
 You can use the gerber files to order these PCBs online, but you need to source the parts to assemble and solder the boards yourself.
+
+### Bill of Materials
+
+| Power Hot Swap | Value      | Package      |
+| -------------- | ---------- | -------------|
+| R1, R3         | 470 kΩ     | 0805         | 
+| R2, R4         | 620 Ω      | 0805         |
+| C1             | 220uF      | SMD,10x10.2mm|
+| Q1, Q2         | FDD4685    | TO-252       |
+| U1, U2         | LTC4412    | TSOT-23-6    |
+| LED1, LED2     | 17-21/GHC-YR1S2/3T | 0805 |
+| XT60           | XT60PW-M   | THT          |
+
+| Power Hot Swap rev0.4B | Value | Package |
+| ----------- | ---------- | --------------|
+| CLR         | 4.7 kΩ     | 0805          | 
+| C1          | 220uF      | SMD,10x10.2mm |
+| Q1, Q2      | FDD4685    | TO-252        |
+| U1, U2      | LTC4412    | TSOT-23-6     |
+| LED         | 17-21/GHC- YR1S2/3T | 0805 |
 
 To reiterate: no one with power electronics experience / qualifications has ever looked at the presented circuit. It seems to work but we never leave the MAVs plugged in unattended in case it fails and causes a fire.
 
