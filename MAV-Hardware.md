@@ -279,6 +279,8 @@ We provide schematics and gerber files for the battery hot-swap board.
 Schematics are available as a PDF and as a .json file compatible with the easyEDA design software (online and free to use).
 You can use the gerber files to order these PCBs online, but you need to source the parts to assemble and solder the boards yourself.
 
+You can also find the project on [Open Source Hardware Lab](https://oshwlab.com/ykompis/battery-hot-swap-2_copy).
+
 ### Bill of Materials
 
 | Power Hot Swap | Value      | Package      |
